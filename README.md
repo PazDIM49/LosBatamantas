@@ -1,3 +1,6 @@
 # LosBatamantas
 Modificado cosas
-Otra modificación
+Otra modificación otra vez
+Prueba conflicto
+1.- Brillante implementado.
+
